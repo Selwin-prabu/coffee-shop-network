@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
 Cisco Packet Tracer implementation of a Coffee Shop Network with VLANs, Inter-VLAN Routing, DHCP, SSH, ACLs and Guest Wi-Fi.
 # ☕ Coffee Shop Network — Cisco Packet Tracer
 
@@ -52,7 +50,6 @@ Performed end-to-end network verification to check device connectivity and netwo
 
 - `CoffeeShop_Network.pkt` — Cisco Packet Tracer project file.
 - `screenshots/` — Network topology screenshots.
-- `configurations/` — Device configuration files (if available).
 
 ## 🎯 Learning Outcomes
 
@@ -67,11 +64,3 @@ Performed end-to-end network verification to check device connectivity and netwo
 **Selwin-Prabu**
 
 Built as a hands-on networking learning project using Cisco Packet Tracer.
-=======
-# Coffee-shop-network
-Cisco Packet Tracer implementation of a Coffee Shop Network with VLANs, Inter-VLAN Routing, DHCP, SSH, ACLs and Guest Wi-Fi.
->>>>>>> 26668fa28c6a598a1a4a1d08064a05b3204e72cd
-=======
-# Coffee-shop-network
-Cisco Packet Tracer implementation of a Coffee Shop Network with VLANs, Inter-VLAN Routing, DHCP, SSH, ACLs and Guest Wi-Fi.
->>>>>>> 6643050 (Initial commit)
